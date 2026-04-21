@@ -1,12 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>html file</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="shortcut icon" href="#">
 </head>
+
 <body>
- <h1>Prctice js</h1>
-    
+    <div id="js_calculator">
+        <h2 id="heading_calculator">Calculate your number</h2>
+        <input type="number" id="number1" placeholder="Frist Number">
+        <select id="operator">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+        </select>
+        <input type="number" id="number2" placeholder="second Number">
+        <button id="cal_button" onclick="calculator()">Calculate</button>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+    <script src="demo.js"></script>
 </body>
 </html>
